@@ -1,1 +1,1 @@
-# LocalPortalGun-source
+This mod adds a portal gun exactly like the one in Portal 2; it pulls textures directly from the game files, so you must have a licensed copy of Portal 2 installed in your Steam folder to use the mod.
